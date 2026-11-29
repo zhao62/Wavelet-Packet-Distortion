@@ -40,7 +40,7 @@ Existing rebalancing strategies—such as naive random oversampling or undersamp
 2. **Epoch-Wise Dynamic Rebalancing:** Rather than generating a static augmented dataset once before training, WPD dynamically synthesizes a fresh class-balanced training set at every epoch to continuously regularize the classifier against overfitting.
 
 <p align="center">
-  <img src="fig4.png" alt="Fig. 4. Overall procedure of the imbalanced fault diagnosis approach" width="75%">
+  <img src="fig4.png" alt="Fig. 4. Overall procedure of the imbalanced fault diagnosis approach" width="48%">
 </p>
 <p align="center">
   <em>Fig. 4. Overall epoch-wise dynamic augmentation and CNN training workflow.</em>
