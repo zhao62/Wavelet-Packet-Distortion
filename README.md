@@ -27,7 +27,7 @@ Existing rebalancing strategies—such as naive random oversampling or undersamp
 
 ---
 
-## 🧠 Methodology Overview
+## ⚙️ Methodology Overview
 
 <p align="center">
   <img src="fig1.png" alt="Fig. 1. Procedures of wavelet packet distortion" width="85%">
